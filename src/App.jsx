@@ -158,8 +158,8 @@ function App() {
                 <Route path="/login" element={<CachedRoute path="/login" element={Login} />} />
                 <Route path="/signup" element={<CachedRoute path="/signup" element={SignUp} />} />
                 <Route path="/about" element={<CachedRoute path="/about" element={About} />} />
-                <Route path="/holiday" element={<CachedRoute path="/holiday" element={HolidayGifting} />} />
-                <Route path="/new" element={<CachedRoute path="/new" element={NewArrivals} />} />
+                <Route path="/holiday-gifting" element={<CachedRoute path="/holiday" element={HolidayGifting} />} />
+                <Route path="/new-arrivals" element={<CachedRoute path="/new" element={NewArrivals} />} />
                 <Route path="/best-sellers" element={<CachedRoute path="/best-sellers" element={BestSellers} />} />
                 <Route path="/checkout" element={<Checkout />} />
                 <Route path="/checkout/success" element={<CheckoutSuccess />} />

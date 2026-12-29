@@ -6,22 +6,22 @@ const popularCategories = [
   {
     title: "Women's Sweaters",
     image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27",
-    href: "/category/womens-sweaters"
+    href: "#"
   },
   {
     title: "Women's Bottom",
     image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1",
-    href: "/category/womens-bottom"
+    href: "#"
   },
   {
     title: "Women's Boots",
     image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2",
-    href: "/category/womens-boots"
+    href: "#"
   },
   {
     title: "Men's Best Sellers",
     image: "https://images.unsplash.com/photo-1617137968427-85924c800a22",
-    href: "/category/mens-best-sellers"
+    href: "#"
   }
 ];
 

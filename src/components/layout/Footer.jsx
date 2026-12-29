@@ -118,17 +118,17 @@ const Footer = () => {
           <MobileFooterSection title="Get Help">
             <ul className="space-y-4">
               <li>
-                <Link to="/help" className="text-sm text-gray-300 hover:text-white outfit-regular transition-colors">
+                <Link to="#" className="text-sm text-gray-300 hover:text-white outfit-regular transition-colors">
                   Help Center
                 </Link>
               </li>
               <li>
-                <Link to="/returns" className="text-sm text-gray-300 hover:text-white outfit-regular transition-colors">
+                <Link to="#" className="text-sm text-gray-300 hover:text-white outfit-regular transition-colors">
                   Return Policy
                 </Link>
               </li>
               <li>
-                <Link to="/shipping" className="text-sm text-gray-300 hover:text-white outfit-regular transition-colors">
+                <Link to="#" className="text-sm text-gray-300 hover:text-white outfit-regular transition-colors">
                   Shipping Info
                 </Link>
               </li>
