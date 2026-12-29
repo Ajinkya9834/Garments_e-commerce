@@ -2,6 +2,8 @@
 
 A modern, high-performance e-commerce website for fashion garments built with React and Vite. Features a clean, responsive design with advanced performance optimizations including lazy loading, component caching, and image preloading.
 
+**Live Demo:** [View Deployed Website](https://your-site.com)
+
 ## ✨ Features
 
 ### 🛍️ E-commerce Functionality
