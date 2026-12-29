@@ -45,7 +45,7 @@ const Footer = () => {
               <span className="sr-only">Twitter</span>
             </a>
             <a href="#" className="text-gray-300 hover:text-white transition-colors">
-              <FiTwitter className="h-6 w-6" aria-hidden="true" />
+              <FiFacebook className="h-6 w-6" aria-hidden="true" />
               <span className="sr-only">Facebook</span>
             </a>
             <a href="#" className="text-gray-300 hover:text-white transition-colors">
